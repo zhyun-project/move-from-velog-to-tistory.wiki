@@ -17,5 +17,5 @@ Welcome to the move-from-velog-to-tistory wiki!
 
 ## erd
 
-- URL : https://aquerytool.com/aquerymain/index/?rurl=24b543b4-131b-4f5e-855f-a12f80eac670&
-- Password : 5an05l
+- URL : https://aquerytool.com/aquerymain/index/?rurl=f0c9842d-3820-41a9-b7fd-22bac7592b20&
+- Password : vqli2a
