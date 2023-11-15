@@ -5,7 +5,7 @@ Welcome to the move-from-velog-to-tistory wiki!
 - java 17
 - jdk 19
 
-
+<br>
 
 ## dependency
 - Lombok
@@ -14,8 +14,14 @@ Welcome to the move-from-velog-to-tistory wiki!
 - H2 DB
 - Data JPA
 
+<br>
 
 ## erd
 
 - URL : https://aquerytool.com/aquerymain/index/?rurl=6872d704-fd94-408d-a777-e920b58e92f5&
 - Password : 63pugj
+
+<br>
+
+## config 서버 repository
+- https://github.com/zhyunk/move-from-velog-to-tistory-config
