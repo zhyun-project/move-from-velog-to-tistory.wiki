@@ -2,7 +2,10 @@ Welcome to the move-from-velog-to-tistory wiki!
 
 벨로그에서 데이터 다운받는 작업만 진행하고 , 
 
-티스토리 업로드는 https://github.com/jojoldu/markdown-tistory 님의 api를 사용!  
+~~티스토리 업로드는 https://github.com/jojoldu/markdown-tistory 님의 api를 사용!~~
+
+[깃허브 API - Markdown](https://docs.github.com/en/rest/markdown/markdown?apiVersion=2022-11-28#render-a-markdown-document) 엔드포인트 사용으로 db markdown -> html 변환
+
 
 <br>
   
