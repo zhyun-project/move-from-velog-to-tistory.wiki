@@ -1,5 +1,11 @@
 Welcome to the move-from-velog-to-tistory wiki!
 
+벨로그에서 데이터 다운받는 작업만 진행하고 , 
+
+티스토리 업로드는 https://github.com/jojoldu/markdown-tistory 님의 api를 사용!  
+
+<br>
+  
 ## 주요 버전
 - Spring Boot 3.1.5
 - java 17
