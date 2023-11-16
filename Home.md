@@ -8,11 +8,11 @@ Welcome to the move-from-velog-to-tistory wiki!
 <br>
 
 ## dependency
-- Lombok
-- Spring Web
-- OpenFeign
 - Spring Cloud Config
 - Spring Cloud Bootstrap
+- Spring Web
+- Lombok
+- OpenFeign
 - H2 DB
 - Data JPA
 
