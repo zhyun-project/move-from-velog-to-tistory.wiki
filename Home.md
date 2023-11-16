@@ -11,6 +11,8 @@ Welcome to the move-from-velog-to-tistory wiki!
 - Lombok
 - Spring Web
 - OpenFeign
+- Spring Cloud Config
+- Spring Cloud Bootstrap
 - H2 DB
 - Data JPA
 
