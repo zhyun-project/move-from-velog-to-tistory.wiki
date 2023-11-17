@@ -19,6 +19,7 @@ Welcome to the move-from-velog-to-tistory wiki!
 ## dependency
 - Spring Cloud Config
 - Spring Cloud Bootstrap
+- Spring Boot Actuator
 - Spring Web
 - Lombok
 - OpenFeign
