@@ -39,17 +39,23 @@ Welcome to the move-from-velog-to-tistory wiki!
 
 <br>
 
-## config 서버 repository
-- https://github.com/zhyunk/move-from-velog-to-tistory-config
 
 <br>
 
 ## 모듈 구성
 ### Config Server Module
 - 암호화 필요한 설정, 변동이 일어날 가능성이 있는 설정 정보를 외부에서 관리하는 서버 모듈
+  - https://github.com/zhyunk/move-from-velog-to-tistory/tree/main/move/config/src/main
+  - config 서버 repository
+    - https://github.com/zhyunk/move-from-velog-to-tistory-config
+<br>
 
 ### Tistory Module
 - 티스토리 업로드 관련 기능을 가진 모듈
+  - https://github.com/zhyunk/move-from-velog-to-tistory/tree/main/move/tistory/src/main
+<br>
 
 ### Velog Module
 - 벨로그 다운로드 관련 기능을 가진 모듈
+  - https://github.com/zhyunk/move-from-velog-to-tistory/tree/main/move/velog/src/main
+<br>
