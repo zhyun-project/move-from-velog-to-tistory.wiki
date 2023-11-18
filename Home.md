@@ -12,7 +12,7 @@ Welcome to the move-from-velog-to-tistory wiki!
 ## 주요 버전
 - Spring Boot 3.1.5 --> 2.7.17   
 : OpenFeign을 이용하여 로컬 저장소에 있는 파일을 api 서버로 전송하려다 보니 File을 MultipartFile로 변환해야 했는데,   
-변환하는 방법으로 Apache의 common 라이브러리에서 제공하는 CommonsMultipartFile 클래스를 활용하고자 버전을 낮춤 (spring 6부터 지원 중단)
+변환하는 방법으로 Apache의 common 라이브러리에서 제공하는 CommonsMultipartFile 클래스를 활용하고자 버전을 낮춤 (spring 6부터 지원 종료)
 - java 17 
 - jdk 19
 
