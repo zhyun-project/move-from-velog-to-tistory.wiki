@@ -65,4 +65,7 @@ Welcome to the move-from-velog-to-tistory wiki!
   
 - [깃허브 API - Markdown](https://docs.github.com/en/rest/markdown/markdown?apiVersion=2022-11-28#render-a-markdown-document) 엔드포인트 사용으로 db markdown -> html 변환  
 
+- service를 model 하위로 관리하는게 맞을까 , 별도로 관리하는게 맞을까 아직 잘 모르겠다.   
+model 하위로 들어가는것도 맞는 것 같고 별도로 관리하는 것도 맞는 것 같고 ..;;   
+우선 model 하위에 들어가야한다는 생각이 좀 더 커서 model 하위에 service를 위치시켰다.   
 <br>
