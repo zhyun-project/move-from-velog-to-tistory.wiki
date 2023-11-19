@@ -47,6 +47,7 @@ Welcome to the move-from-velog-to-tistory wiki!
 ### Tistory Module
 - 티스토리 업로드 관련 기능을 가진 모듈
   - https://github.com/zhyunk/move-from-velog-to-tistory/tree/main/move/tistory/src/main
+  - 매일 0시 1분에 `/post-upload` 실행
 <br>
 
 ### Velog Module
