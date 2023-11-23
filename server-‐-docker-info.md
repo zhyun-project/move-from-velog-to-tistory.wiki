@@ -21,7 +21,7 @@ docker run -d -p 8888:8888 --network move-blog-network -e "spring.profile.active
 
 # tistory service 실행
 ```bash
-
+docker run -d -p 8880:8080 --network move-blog-network --name move-tistory zhyun/move-tistory:1.0
 ```
 
 
