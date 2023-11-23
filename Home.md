@@ -59,7 +59,12 @@ Welcome to the move-from-velog-to-tistory wiki!
 
 <br>
 
-- 벨로그에서 데이터 다운받는 작업만 진행  
+- `GET http://zhyun.kim:8880/h2-console`  
+-> 집에서만 접근 가능   
+
+- `GET http://zhyun.kim:8880/get-posts`   
+-> h2 db에서 posts 데이터 전체 조회   
+-> 집에서만 접근 가능   
 
 - ~~티스토리 업로드는 https://github.com/jojoldu/markdown-tistory 님의 api를 사용!~~  
 -> 백업본 업로드에는 맞지 않는것 같아 보류  
