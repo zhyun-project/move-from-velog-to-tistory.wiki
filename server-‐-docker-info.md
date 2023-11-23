@@ -19,4 +19,11 @@ docker run -d -p 8880:8080 --network move-blog-network --restart always -e "spri
 
 <br>
 
-
+# tistory service - h2 db 매일 백업
+0시 1분에 게시글 포스팅이 진행되기 때문에 0시 5분에 h2 db의 백업본을 만들도록 설정  
+```bash
+crontab -e
+```
+```bash
+5 0 * * * docker cp move-tistory:/_h2 /var/www/project/move-tisotry/h2_backup_$(date +"%Y-%m-%d_%H:%M:%S")
+```
