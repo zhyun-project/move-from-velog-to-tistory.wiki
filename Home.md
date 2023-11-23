@@ -60,7 +60,7 @@ Welcome to the move-from-velog-to-tistory wiki!
 <br>
 
 - `GET http://zhyun.kim:8880/h2-console`  
--> jdbc:h2:/_h2/tistory   
+-> url = jdbc:h2:/_h2/tistory   
 -> 집에서만 접근 가능   
 
 - `GET http://zhyun.kim:8880/get-posts`   
