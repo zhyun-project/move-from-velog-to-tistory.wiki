@@ -5,7 +5,7 @@ Welcome to the move-from-velog-to-tistory wiki!
   
 ## 주요 버전
 - Spring Boot 3.1.5 --> 2.7.17   
-: Apache의 common 라이브러리에서 제공하는 CommonsMultipartFile 클래스를 활용하고자 버전을 낮춤  
+Apache의 common 라이브러리에서 제공하는 CommonsMultipartFile 클래스를 활용하고자 버전을 낮춤  
   -> Spring Boot3 (Spring6) 부터 지원 종료    
   -> OpenFeign을 이용하여 로컬 저장소에 있는 파일을 api 서버로 전송하기 위해 File을 MultipartFile로 변환하는데 사용
 - java 17 
