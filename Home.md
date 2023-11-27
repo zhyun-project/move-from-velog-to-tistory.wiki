@@ -64,6 +64,11 @@ Apache의 common 라이브러리에서 제공하는 CommonsMultipartFile 클래�
 -> tistory upload post 개수 변경  
 -> 집에서만 접근 가능   
 
+- GET [https://proj.zhyun.kim/h2](https://proj.zhyun.kim/h2)
+-> h2 web console
+-> JDBC URL = jdbc:h2:/_h2/tistory
+-> 집에서만 접근 가능
+
 - GET [https://proj.zhyun.kim/posts](https://proj.zhyun.kim/posts)   
 -> h2 db에서 posts 데이터 전체 조회   
 -> 집에서만 접근 가능   
