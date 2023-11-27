@@ -61,7 +61,7 @@ Apache의 common 라이브러리에서 제공하는 CommonsMultipartFile 클래�
 <br>
 
 - POST [https://proj.zhyun.kim/refresh](https://proj.zhyun.kim/refresh)  
--> tistory upload post 개수 변경  
+-> tistory upload post 개수 등 설정 정보 수정시  사용      
 -> 집에서만 접근 가능   
 
 - GET [https://proj.zhyun.kim/h2](https://proj.zhyun.kim/h2)
