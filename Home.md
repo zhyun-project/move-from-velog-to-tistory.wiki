@@ -60,6 +60,10 @@ Apache의 common 라이브러리에서 제공하는 CommonsMultipartFile 클래�
 
 <br>
 
+- GET https://jenkins.zhyun.kim/login  
+-> 첫 실행시 /login으로 진입해야 됨  
+-> 집에서만 접근 가능  
+
 - POST [https://proj.zhyun.kim/refresh](https://proj.zhyun.kim/refresh)  
 -> tistory upload post 개수 등 설정 정보 수정시  사용      
 -> 집에서만 접근 가능   
