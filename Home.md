@@ -63,6 +63,8 @@ Apache의 common 라이브러리에서 제공하는 CommonsMultipartFile 클래�
 - GET https://jenkins.zhyun.kim  
 -> jenkins 관리  
 
+<br>
+
 - POST [https://proj.zhyun.kim/refresh](https://proj.zhyun.kim/refresh)  
 -> tistory upload post 개수 등 설정 정보 수정시  사용      
 -> 집에서만 접근 가능   
@@ -79,6 +81,8 @@ Apache의 common 라이브러리에서 제공하는 CommonsMultipartFile 클래�
 - GET [https://proj.zhyun.kim](https://proj.zhyun.kim)   
 -> tistory 내 블로그 목록 상세 조회   
 -> 집에서만 접근 가능   
+
+<br>
 
 
 - ~~티스토리 업로드는 https://github.com/jojoldu/markdown-tistory 님의 api를 사용!~~  
