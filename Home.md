@@ -89,6 +89,8 @@ Apache의 common 라이브러리에서 제공하는 CommonsMultipartFile 클래�
 -> 백업본 업로드에는 맞지 않는것 같아 보류  
   
 - [깃허브 API - Markdown](https://docs.github.com/en/rest/markdown/markdown?apiVersion=2022-11-28#render-a-markdown-document) 엔드포인트 사용으로 db markdown -> html 변환  
+-> github api를 사용하여 변환할 경우 code 블럭이 <pre>태그 하나로 감싸져서 반환된다.  
+티스토리의 highlight.js가 적용되게 하려면 code 블럭을 <pre><code> 태그로 감싸야 한다. 
 
 - service를 model 하위로 관리하는게 맞을까 , 별도로 관리하는게 맞을까 아직 잘 모르겠다.   
 model 하위로 들어가는것도 맞는 것 같고 별도로 관리하는 것도 맞는 것 같고 ..;;   
