@@ -60,25 +60,28 @@ Apache의 common 라이브러리에서 제공하는 CommonsMultipartFile 클래�
 
 <br>
 
-- GET https://jenkins.zhyun.kim  
+> 23.12.18일자로 앱 서버 종료 
+
+
+- ~~GET https://jenkins.zhyun.kim~~  
 -> jenkins 관리  
 
 <br>
 
-- POST [https://proj.zhyun.kim/refresh](https://proj.zhyun.kim/refresh)  
+- ~~POST [https://proj.zhyun.kim/refresh](https://proj.zhyun.kim/refresh)~~  
 -> tistory upload post 개수 등 설정 정보 수정시  사용      
 -> 집에서만 접근 가능   
 
-- GET [https://proj.zhyun.kim/h2](https://proj.zhyun.kim/h2)  
+- ~~GET [https://proj.zhyun.kim/h2](https://proj.zhyun.kim/h2)~~  
 -> h2 web console  
 -> JDBC URL = jdbc:h2:/_h2/tistory  
 -> 집에서만 접근 가능  
 
-- GET [https://proj.zhyun.kim/posts](https://proj.zhyun.kim/posts)   
+- ~~GET [https://proj.zhyun.kim/posts](https://proj.zhyun.kim/posts)~~   
 -> h2 db에서 posts 데이터 전체 조회   
 -> 집에서만 접근 가능   
 
-- GET [https://proj.zhyun.kim](https://proj.zhyun.kim)   
+- ~~GET [https://proj.zhyun.kim](https://proj.zhyun.kim)~~   
 -> tistory 내 블로그 목록 상세 조회   
 -> 집에서만 접근 가능   
 
