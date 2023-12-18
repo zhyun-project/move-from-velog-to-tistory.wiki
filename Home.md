@@ -62,12 +62,6 @@ Apache의 common 라이브러리에서 제공하는 CommonsMultipartFile 클래�
 
 > 23.12.18일자로 웹앱 실행 종료 
 
-
-- ~~GET https://jenkins.zhyun.kim~~  
--> jenkins 관리  
-
-<br>
-
 - ~~POST [https://proj.zhyun.kim/refresh](https://proj.zhyun.kim/refresh)~~  
 -> tistory upload post 개수 등 설정 정보 수정시  사용      
 -> 집에서만 접근 가능   
