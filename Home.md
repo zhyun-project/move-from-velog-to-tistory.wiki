@@ -60,7 +60,7 @@ Apache의 common 라이브러리에서 제공하는 CommonsMultipartFile 클래�
 
 <br>
 
-> 23.12.18일자로 웹앱 종료 
+> 23.12.18일자로 웹앱 실행 종료 
 
 
 - ~~GET https://jenkins.zhyun.kim~~  
