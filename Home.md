@@ -1,5 +1,3 @@
-Welcome to the move-from-velog-to-tistory wiki!
-
 > [!NOTE]  
 > 티스토리 API 중단으로 인해 추억으로 보관
 
